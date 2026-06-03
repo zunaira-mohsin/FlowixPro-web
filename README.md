@@ -1,6 +1,6 @@
 # Flowix Pro Frontend
 
-React + Vite frontend with an Express API (dev middleware / production server).
+React + Vite single-page application.
 
 ## Prerequisites
 
@@ -26,20 +26,6 @@ Using npm instead:
 npm install
 ```
 
-### Environment variables (optional)
-
-Create a `.env` file in the project root if you need custom API behavior:
-
-```env
-PING_MESSAGE=hello
-PORT=3000
-```
-
-| Variable       | Description                          | Default   |
-|----------------|--------------------------------------|-----------|
-| `PING_MESSAGE` | Response for `GET /api/ping`         | `ping`    |
-| `PORT`         | Production server port (`npm start`) | `3000`    |
-
 ## Run the project
 
 ### Development
@@ -56,7 +42,7 @@ npm run dev
 
 ### Production build
 
-Builds the client (SPA) and server:
+Builds the static site to `dist/spa`:
 
 ```bash
 pnpm build
@@ -66,37 +52,23 @@ pnpm build
 npm run build
 ```
 
-Build only the client or server:
+### Preview production build locally
 
 ```bash
-pnpm run build:client
-pnpm run build:server
+pnpm preview
 ```
 
 ```bash
-npm run build:client
-npm run build:server
-```
-
-### Production run
-
-Run after `build`. Serves the built app (default **http://localhost:3000**, or set `PORT`):
-
-```bash
-pnpm start
-```
-
-```bash
-npm start
+npm run preview
 ```
 
 ## Other commands
 
-| Command              | Description                    |
-|----------------------|--------------------------------|
-| `pnpm test`          | Run tests once (Vitest)        |
-| `pnpm run typecheck` | TypeScript check (`tsc`)       |
-| `pnpm run format.fix`| Format code with Prettier      |
+| Command               | Description              |
+|-----------------------|--------------------------|
+| `pnpm test`           | Run tests once (Vitest)  |
+| `pnpm run typecheck`  | TypeScript check (`tsc`) |
+| `pnpm run format.fix` | Format code with Prettier |
 
 npm equivalents: `npm test`, `npm run typecheck`, `npm run format.fix`
 
@@ -122,7 +94,7 @@ git branch -a
 pnpm install
 pnpm dev
 
-# Ship to production
+# Production build
 pnpm build
-pnpm start
+pnpm preview
 ```
