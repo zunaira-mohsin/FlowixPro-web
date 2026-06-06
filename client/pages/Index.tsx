@@ -21,20 +21,26 @@ function Navbar() {
           className="h-8 w-auto max-w-[150px]"
         />
 
-        {/* Desktop nav */}
-        <div className="hidden lg:flex items-center gap-8">
-          {["Home", "Product", "Template", "Services", "Resources"].map(
-            (item, i) => (
-              <a
-                key={item}
-                href="#"
-                className={`font-nunito text-[17px] text-neutral-700 hover:text-brand-primary transition-colors ${i === 0 ? "font-bold" : "font-semibold"}`}
-              >
-                {item}
-              </a>
-            )
-          )}
-        </div>
+       {/* Desktop nav */}
+<div className="hidden lg:flex items-center gap-8">
+  {[
+    { name: "Home", to: "/" },
+    { name: "Product", to: "/coming-soon" },
+    { name: "Template", to: "/coming-soon" },
+    { name: "Services", to: "/coming-soon" },
+    { name: "Resources", to: "/coming-soon" },
+  ].map((item, i) => (
+    <Link
+      key={item.name}
+      to={item.to}
+      className={`font-nunito text-[17px] text-neutral-700 hover:text-brand-primary transition-colors ${
+        i === 0 ? "font-bold" : "font-semibold"
+      }`}
+    >
+      {item.name}
+    </Link>
+  ))}
+</div>
 
         {/* CTA buttons */}
         <div className="hidden lg:flex items-center gap-1">
@@ -57,30 +63,38 @@ function Navbar() {
         </button>
       </div>
 
-      {/* Mobile menu */}
-      {menuOpen && (
-        <div className="lg:hidden bg-white border-t border-gray-100 px-6 py-4 flex flex-col gap-4">
-          {["Home", "Product", "Template", "Services", "Resources"].map(
-            (item, i) => (
-              <a
-                key={item}
-                href="#"
-                className={`font-nunito text-[17px] text-neutral-700 ${i === 0 ? "font-bold" : "font-semibold"}`}
-              >
-                {item}
-              </a>
-            )
-          )}
-          <div className="flex gap-3 pt-2">
-            <button className="flex-1 py-3 font-semibold text-neutral-700 border border-neutral-300 rounded-xl font-poppins">
-              Login
-            </button>
-            <button className="flex-1 py-3 font-semibold text-white bg-brand-primary rounded-xl font-poppins">
-              Get Started
-            </button>
-          </div>
-        </div>
-      )}
+     {/* Mobile menu */}
+{menuOpen && (
+  <div className="lg:hidden bg-white border-t border-gray-100 px-6 py-4 flex flex-col gap-4">
+    {[
+      { name: "Home", to: "/" },
+      { name: "Product", to: "/coming-soon" },
+      { name: "Template", to: "/coming-soon" },
+      { name: "Services", to: "/coming-soon" },
+      { name: "Resources", to: "/coming-soon" },
+    ].map((item, i) => (
+      <Link
+        key={item.name}
+        to={item.to}
+        className={`font-nunito text-[17px] text-neutral-700 hover:text-brand-primary transition-colors ${
+          i === 0 ? "font-bold" : "font-semibold"
+        }`}
+        onClick={() => setMenuOpen(false)} // 👈 important UX fix
+      >
+        {item.name}
+      </Link>
+    ))}
+
+    <div className="flex gap-3 pt-2">
+      <button className="flex-1 py-3 font-semibold text-neutral-700 border border-neutral-300 rounded-xl font-poppins">
+        Login
+      </button>
+      <button className="flex-1 py-3 font-semibold text-white bg-brand-primary rounded-xl font-poppins">
+        Get Started
+      </button>
+    </div>
+  </div>
+)}
     </nav>
   );
 }
@@ -820,7 +834,7 @@ function Footer() {
               <h4 className="font-poppins font-semibold text-neutral-900 text-sm uppercase tracking-wider">{col.title}</h4>
               <div className="flex flex-col gap-3">
                 {col.links.map((link) => (
-                  <a key={link} href="#" className="text-neutral-600 hover:text-neutral-900 text-sm transition-colors">{link}</a>
+                  <Link key={link} to="/coming-soon" className="text-neutral-600 hover:text-neutral-900 text-sm transition-colors">{link}</Link>
                 ))}
               </div>
             </div>
@@ -830,8 +844,8 @@ function Footer() {
         <div className="border-t border-neutral-200 mt-12 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-neutral-500 text-sm">© 2024 FlowixPro. All rights reserved.</p>
           <div className="flex gap-6">
-            <a href="#" className="text-neutral-500 hover:text-neutral-900 text-sm transition-colors">Privacy Policy</a>
-            <a href="#" className="text-neutral-500 hover:text-neutral-900 text-sm transition-colors">Terms of Service</a>
+            <Link to="/coming-soon" className="text-neutral-500 hover:text-neutral-900 text-sm transition-colors">Privacy Policy</Link>
+            <Link to="/coming-soon" className="text-neutral-500 hover:text-neutral-900 text-sm transition-colors">Terms of Service</Link>
           </div>
         </div>
       </div>
