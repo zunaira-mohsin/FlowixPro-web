@@ -16,7 +16,7 @@ export function HeroSection() {
       >
         <div className="flex flex-col gap-5 w-full lg:flex-1 lg:max-w-[560px] xl:max-w-[600px] text-center lg:text-left items-center lg:items-stretch">
           <div className="flex flex-col gap-3 w-full">
-            <h1 className="font-poppins font-bold text-[1.75rem] sm:text-3xl md:text-4xl lg:text-[44px] xl:text-[52px] leading-[1.2] sm:leading-[1.3] md:leading-[1.35] lg:leading-[1.4] tracking-tight text-neutral-800">
+            <h1 className="font-poppins font-bold text-[1.75rem] sm:text-3xl md:text-4xl lg:text-[44px] xl:text-[52px] leading-[1] sm:leading-[1] md:leading-[1] lg:leading-[1] tracking-tight text-neutral-800">
               Instantly turn messy client messages into clear, professional{" "}
               <span className="text-brand-primary">project scopes</span>.
             </h1>
