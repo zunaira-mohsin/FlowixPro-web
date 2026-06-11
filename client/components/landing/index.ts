@@ -1,0 +1,11 @@
+export { Navbar } from "./Navbar";
+export { HeroSection } from "./HeroSection";
+export { StatsSection } from "./StatsSection";
+export { ProblemSection } from "./ProblemSection";
+export { ComparisonSection } from "./ComparisonSection";
+export { DemoSection } from "./DemoSection";
+export { HowItWorksSection } from "./HowItWorksSection";
+export { PricingSection } from "./PricingSection";
+export { FeaturesSection } from "./FeaturesSection";
+export { CTASection } from "./CTASection";
+export { Footer } from "./Footer";
