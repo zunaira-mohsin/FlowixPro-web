@@ -1,3 +1,12 @@
+import {
+  LandingContainer,
+  LandingSection,
+  SECTION_STACK,
+  SECTION_SUBTITLE,
+  SECTION_TITLE,
+  SectionHeader,
+} from "./layout";
+
 function FeatureCheck({ variant }: { variant: "light" | "pro" }) {
   const isPro = variant === "pro";
 
@@ -54,30 +63,28 @@ const AGENCY_FEATURES = [
 
 export function PricingSection() {
   return (
-    <section className="bg-[#F9FAFA] py-10 md:py-12 lg:py-14">
-      <div className="max-w-[1440px] mx-auto px-6 lg:px-16 flex flex-col gap-12">
-        <div className="flex flex-col items-center gap-6 max-w-[936px] mx-auto text-center">
-          <h2 className="font-['SF_Pro_Display',_-apple-system,_Roboto,_Helvetica,_sans-serif] font-medium text-3xl md:text-[40px] text-[#0C1322] leading-snug tracking-tight">
-            Simple and Transparent Pricing
-          </h2>
-          <p className="text-[#0C1322] text-lg md:text-2xl leading-relaxed tracking-tight max-w-[712px]">
+    <LandingSection>
+      <LandingContainer className={SECTION_STACK}>
+        <SectionHeader>
+          <h2 className={SECTION_TITLE}>Simple and Transparent Pricing</h2>
+          <p className={`${SECTION_SUBTITLE} max-w-[712px]`}>
             Choose the perfect plan that matches your freelance workload and project volume with complete transparency. Start with a free 7-day trial on Pro.
           </p>
-        </div>
+        </SectionHeader>
 
-        <div className="bg-white rounded-[32px] p-3 flex flex-col lg:flex-row items-stretch gap-4 mx-auto w-full max-w-[976px]">
-          <div className="flex-1 bg-brand-50 rounded-[30px] overflow-hidden flex flex-col">
-            <div className="p-8 flex flex-col gap-4">
+        <div className="bg-white rounded-2xl sm:rounded-[32px] p-2 sm:p-3 flex flex-col lg:flex-row items-stretch gap-3 sm:gap-4 mx-auto w-full max-w-[976px]">
+          <div className="flex-1 bg-brand-50 rounded-2xl sm:rounded-[30px] overflow-hidden flex flex-col">
+            <div className="p-5 sm:p-6 md:p-8 flex flex-col gap-3 sm:gap-4">
               <p className="font-poppins font-semibold text-base text-[#1D2127] tracking-wide">Free Plan</p>
               <div className="flex items-baseline gap-2">
-                <span className="font-poppins font-extrabold text-4xl text-[#1D2127]">$0</span>
+                <span className="font-poppins font-extrabold text-3xl sm:text-4xl text-[#1D2127]">$0</span>
                 <div className="flex flex-col">
                   <span className="font-poppins text-xs text-[#B9BEC1]">per editor/month</span>
                   <span className="font-poppins text-xs text-[#B9BEC1]">billed monthly</span>
                 </div>
               </div>
             </div>
-            <div className="px-6 pb-6 flex flex-col gap-9 flex-1">
+            <div className="px-4 sm:px-6 pb-5 sm:pb-6 flex flex-col gap-6 sm:gap-9 flex-1">
               <div className="flex flex-col gap-3 flex-1">
                 {FREE_PLAN_FEATURES.map((f) => (
                   <div key={f} className="flex items-start gap-2">
@@ -86,20 +93,22 @@ export function PricingSection() {
                   </div>
                 ))}
               </div>
-              <button className="w-full py-4 font-semibold text-lg text-brand-primary bg-[#F1EFFF] rounded-xl font-['SF_Pro_Display',_-apple-system,_Roboto,_Helvetica,_sans-serif] hover:bg-brand-primary/10 transition-colors">
+              <button className="w-full py-3.5 sm:py-4 font-semibold text-base sm:text-lg text-brand-primary bg-[#F1EFFF] rounded-xl font-['SF_Pro_Display',_-apple-system,_Roboto,_Helvetica,_sans-serif] hover:bg-brand-primary/10 transition-colors">
                 Choose Plan
               </button>
             </div>
           </div>
 
-          <div className="flex-1 bg-brand-primary rounded-[30px] overflow-hidden flex flex-col relative shadow-lg">
-            <div className="p-8 flex flex-col gap-4">
-              <div className="flex items-center justify-between">
+          <div className="flex-1 bg-brand-primary rounded-2xl sm:rounded-[30px] overflow-hidden flex flex-col relative shadow-lg">
+            <div className="p-5 sm:p-6 md:p-8 flex flex-col gap-3 sm:gap-4">
+              <div className="flex flex-wrap items-center justify-between gap-2">
                 <p className="font-poppins font-semibold text-base text-white tracking-wide">Pro Plan</p>
-                <span className="bg-white text-brand-primary-light font-poppins font-medium text-xs px-2 py-1.5 rounded-lg tracking-wide">Most Popular</span>
+                <span className="bg-white text-brand-primary-light font-poppins font-medium text-xs px-2 py-1.5 rounded-lg tracking-wide">
+                  Most Popular
+                </span>
               </div>
               <div className="flex items-baseline gap-2">
-                <span className="font-poppins font-extrabold text-4xl text-white">$30</span>
+                <span className="font-poppins font-extrabold text-3xl sm:text-4xl text-white">$30</span>
                 <div className="flex flex-col">
                   <span className="font-poppins text-xs text-[#B9BEC1]">per editor/month</span>
                   <span className="font-poppins text-xs text-[#B9BEC1]">billed monthly</span>
@@ -107,7 +116,7 @@ export function PricingSection() {
               </div>
               <p className="font-poppins font-medium text-sm text-white/90">Free 7-day trial</p>
             </div>
-            <div className="px-6 pb-6 flex flex-col gap-9 flex-1">
+            <div className="px-4 sm:px-6 pb-5 sm:pb-6 flex flex-col gap-6 sm:gap-9 flex-1">
               <div className="flex flex-col gap-3 flex-1">
                 {PRO_PLAN_FEATURES.map((f) => (
                   <div key={f} className="flex items-start gap-2">
@@ -116,24 +125,24 @@ export function PricingSection() {
                   </div>
                 ))}
               </div>
-              <button className="w-full py-4 font-semibold text-lg text-brand-primary bg-white rounded-xl font-['SF_Pro_Display',_-apple-system,_Roboto,_Helvetica,_sans-serif] hover:bg-white/90 transition-colors">
+              <button className="w-full py-3.5 sm:py-4 font-semibold text-base sm:text-lg text-brand-primary bg-white rounded-xl font-['SF_Pro_Display',_-apple-system,_Roboto,_Helvetica,_sans-serif] hover:bg-white/90 transition-colors">
                 Start Free 7-Day Trial
               </button>
             </div>
           </div>
 
-          <div className="flex-1 bg-brand-50 rounded-[30px] overflow-hidden flex flex-col">
-            <div className="p-8 flex flex-col gap-4">
+          <div className="flex-1 bg-brand-50 rounded-2xl sm:rounded-[30px] overflow-hidden flex flex-col">
+            <div className="p-5 sm:p-6 md:p-8 flex flex-col gap-3 sm:gap-4">
               <p className="font-poppins font-semibold text-base text-[#1D2127] tracking-wide">Agency Plan</p>
               <div className="flex items-baseline gap-2">
-                <span className="font-poppins font-extrabold text-4xl text-[#1D2127]">$60</span>
+                <span className="font-poppins font-extrabold text-3xl sm:text-4xl text-[#1D2127]">$60</span>
                 <div className="flex flex-col">
                   <span className="font-poppins text-xs text-[#B9BEC1]">per editor/month</span>
                   <span className="font-poppins text-xs text-[#B9BEC1]">billed monthly</span>
                 </div>
               </div>
             </div>
-            <div className="px-6 pb-6 flex flex-col gap-9 flex-1">
+            <div className="px-4 sm:px-6 pb-5 sm:pb-6 flex flex-col gap-6 sm:gap-9 flex-1">
               <div className="flex flex-col gap-3 flex-1">
                 {AGENCY_FEATURES.map((f) => (
                   <div key={f} className="flex items-start gap-2">
@@ -142,13 +151,13 @@ export function PricingSection() {
                   </div>
                 ))}
               </div>
-              <button className="w-full py-4 font-semibold text-lg text-brand-primary bg-[#F1EFFF] rounded-xl font-['SF_Pro_Display',_-apple-system,_Roboto,_Helvetica,_sans-serif] hover:bg-brand-primary/10 transition-colors">
+              <button className="w-full py-3.5 sm:py-4 font-semibold text-base sm:text-lg text-brand-primary bg-[#F1EFFF] rounded-xl font-['SF_Pro_Display',_-apple-system,_Roboto,_Helvetica,_sans-serif] hover:bg-brand-primary/10 transition-colors">
                 Choose Plan
               </button>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </LandingContainer>
+    </LandingSection>
   );
 }

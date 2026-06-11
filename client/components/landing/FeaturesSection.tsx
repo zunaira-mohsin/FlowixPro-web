@@ -1,3 +1,12 @@
+import {
+  LandingContainer,
+  LandingSection,
+  SECTION_STACK,
+  SECTION_SUBTITLE,
+  SECTION_TITLE,
+  SectionHeader,
+} from "./layout";
+
 const FEATURES = [
   {
     icon: (
@@ -39,31 +48,35 @@ const FEATURES = [
 
 export function FeaturesSection() {
   return (
-    <section className="bg-[#F9FAFA] py-10 md:py-12 lg:py-14">
-      <div className="max-w-[1440px] mx-auto px-6 lg:px-16 flex flex-col gap-12">
-        <div className="flex flex-col items-center gap-6 max-w-[852px] mx-auto text-center">
-          <h2 className="font-['SF_Pro_Display',_-apple-system,_Roboto,_Helvetica,_sans-serif] font-medium text-3xl md:text-[40px] text-[#0C1322] leading-snug tracking-tight">
+    <LandingSection>
+      <LandingContainer className={SECTION_STACK}>
+        <SectionHeader className="max-w-[852px]">
+          <h2 className={SECTION_TITLE}>
             Built for the modern freelancer who hates messy client communication.
           </h2>
-          <p className="text-[#0C1322] text-lg md:text-2xl leading-relaxed tracking-tight max-w-[946px]">
+          <p className={`${SECTION_SUBTITLE} max-w-[946px]`}>
             Powerful AI designed specifically for freelancers to instantly transform chaotic voice notes, rambling emails, and unclear requests into clean, professional project scopes that impress clients and save hours of work.
           </p>
-        </div>
+        </SectionHeader>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-[1352px] mx-auto w-full">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6 w-full max-w-[1352px] mx-auto">
           {FEATURES.map((feature) => (
-            <div key={feature.title} className="bg-neutral-50 border-2 border-[#E1E5EC] rounded-xl p-6 flex flex-col gap-9">
-              <div className="w-[60px] h-[60px] bg-white rounded-lg flex items-center justify-center">
+            <div key={feature.title} className="bg-neutral-50 border-2 border-[#E1E5EC] rounded-xl p-5 sm:p-6 flex flex-col gap-6 sm:gap-9">
+              <div className="w-[52px] h-[52px] sm:w-[60px] sm:h-[60px] bg-white rounded-lg flex items-center justify-center">
                 {feature.icon}
               </div>
-              <div className="flex flex-col gap-4">
-                <h3 className="font-['SF_Pro_Display',_-apple-system,_Roboto,_Helvetica,_sans-serif] font-medium text-2xl text-neutral-800">{feature.title}</h3>
-                <p className="font-['SF_Pro_Display',_-apple-system,_Roboto,_Helvetica,_sans-serif] text-neutral-700 text-base md:text-lg leading-6">{feature.description}</p>
+              <div className="flex flex-col gap-3 sm:gap-4">
+                <h3 className="font-['SF_Pro_Display',_-apple-system,_Roboto,_Helvetica,_sans-serif] font-medium text-xl sm:text-2xl text-neutral-800">
+                  {feature.title}
+                </h3>
+                <p className="font-['SF_Pro_Display',_-apple-system,_Roboto,_Helvetica,_sans-serif] text-neutral-700 text-sm sm:text-base md:text-lg leading-6">
+                  {feature.description}
+                </p>
               </div>
             </div>
           ))}
         </div>
-      </div>
-    </section>
+      </LandingContainer>
+    </LandingSection>
   );
 }

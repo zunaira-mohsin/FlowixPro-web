@@ -5,6 +5,7 @@ import {
   FaTiktok,
   FaXTwitter,
 } from "react-icons/fa6";
+import { LANDING_CONTAINER } from "./layout";
 
 const SOCIAL_LINKS = [
   {
@@ -42,16 +43,16 @@ const FOOTER_COLUMNS = [
 
 export function Footer() {
   return (
-    <footer className="bg-white text-neutral-900 py-16">
-      <div className="max-w-[1440px] mx-auto px-6 lg:px-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10">
-          <div className="lg:col-span-2 flex flex-col gap-5">
+    <footer className="bg-white text-neutral-900 py-10 sm:py-12 lg:py-16">
+      <div className={LANDING_CONTAINER}>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8 sm:gap-10">
+          <div className="sm:col-span-2 lg:col-span-2 flex flex-col gap-4 sm:gap-5">
             <img
               src="https://api.builder.io/api/v1/image/assets/TEMP/a23c31422abf5acaf5b4af18024ee40d553385e1?width=310"
               alt="FlowixPro Logo"
-              className="h-8 w-auto max-w-[150px]"
+              className="h-7 sm:h-8 w-auto max-w-[120px] sm:max-w-[150px]"
             />
-            <p className="text-neutral-600 text-base leading-6 max-w-xs">
+            <p className="text-neutral-600 text-sm sm:text-base leading-6 max-w-xs">
               Turn messy client messages into clear, professional project scopes instantly. Built for modern freelancers.
             </p>
             <div className="flex flex-col gap-3">
@@ -76,9 +77,9 @@ export function Footer() {
           </div>
 
           {FOOTER_COLUMNS.map((col) => (
-            <div key={col.title} className="flex flex-col gap-4">
+            <div key={col.title} className="flex flex-col gap-3 sm:gap-4">
               <h4 className="font-poppins font-semibold text-neutral-900 text-sm uppercase tracking-wider">{col.title}</h4>
-              <div className="flex flex-col gap-3">
+              <div className="flex flex-col gap-2 sm:gap-3">
                 {col.links.map((link) => (
                   <a key={link} href="#" className="text-neutral-600 hover:text-neutral-900 text-sm transition-colors">{link}</a>
                 ))}
@@ -87,9 +88,9 @@ export function Footer() {
           ))}
         </div>
 
-        <div className="border-t border-neutral-200 mt-12 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+        <div className="border-t border-neutral-200 mt-8 sm:mt-12 pt-6 sm:pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
           <p className="text-neutral-500 text-sm">© 2024 FlowixPro. All rights reserved.</p>
-          <div className="flex gap-6">
+          <div className="flex flex-wrap justify-center gap-4 sm:gap-6">
             <a href="#" className="text-neutral-500 hover:text-neutral-900 text-sm transition-colors">Privacy Policy</a>
             <a href="#" className="text-neutral-500 hover:text-neutral-900 text-sm transition-colors">Terms of Service</a>
           </div>

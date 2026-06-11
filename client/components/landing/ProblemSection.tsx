@@ -1,3 +1,12 @@
+import {
+  LandingContainer,
+  LandingSection,
+  SECTION_STACK,
+  SECTION_SUBTITLE,
+  SECTION_TITLE,
+  SectionHeader,
+} from "./layout";
+
 const MESSAGES = [
   {
     source: "WhatsApp",
@@ -18,29 +27,29 @@ const MESSAGES = [
 
 export function ProblemSection() {
   return (
-    <section className="bg-[#F9FAFA] py-10 md:py-12 lg:py-14">
-      <div className="max-w-[1440px] mx-auto px-6 lg:px-16 flex flex-col gap-12">
-        <div className="flex flex-col items-center gap-6 max-w-[936px] mx-auto text-center">
-          <h2 className="font-['SF_Pro_Display',_-apple-system,_Roboto,_Helvetica,_sans-serif] font-medium text-3xl md:text-[40px] text-[#0C1322] leading-snug tracking-tight">
+    <LandingSection>
+      <LandingContainer className={SECTION_STACK}>
+        <SectionHeader>
+          <h2 className={SECTION_TITLE}>
             Freelancing is great but messy client communication often creates constant chaos and frustration.
           </h2>
-          <p className="text-[#0C1322] text-lg md:text-2xl leading-relaxed tracking-tight max-w-[1102px]">
+          <p className={`${SECTION_SUBTITLE} max-w-[1102px]`}>
             Stop wasting hours decoding rambling voice notes, messy emails, and unclear requests. Our tool instantly transforms chaotic client messages into clear, professional project scopes so you can focus on delivering great work.
           </p>
-        </div>
+        </SectionHeader>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5 sm:gap-6 md:gap-8">
           {MESSAGES.map((msg) => (
-            <div key={msg.source} className="bg-white border border-[#C4C4C4] rounded-3xl p-9 flex flex-col gap-4">
-              <div className="flex items-center justify-between">
-                <span className="font-poppins font-medium text-xl text-neutral-700">{msg.source}</span>
-                <span className="font-poppins text-sm text-neutral-700">{msg.time}</span>
+            <div key={msg.source} className="bg-white border border-[#C4C4C4] rounded-2xl sm:rounded-3xl p-6 sm:p-8 lg:p-9 flex flex-col gap-3 sm:gap-4">
+              <div className="flex items-center justify-between gap-3">
+                <span className="font-poppins font-medium text-lg sm:text-xl text-neutral-700">{msg.source}</span>
+                <span className="font-poppins text-xs sm:text-sm text-neutral-700 shrink-0">{msg.time}</span>
               </div>
-              <p className="font-poppins text-neutral-600 text-base md:text-lg leading-7">{msg.text}</p>
+              <p className="font-poppins text-neutral-600 text-sm sm:text-base md:text-lg leading-6 sm:leading-7">{msg.text}</p>
             </div>
           ))}
         </div>
-      </div>
-    </section>
+      </LandingContainer>
+    </LandingSection>
   );
 }

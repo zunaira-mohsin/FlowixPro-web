@@ -1,3 +1,12 @@
+import {
+  LandingContainer,
+  LandingSection,
+  SECTION_STACK,
+  SECTION_SUBTITLE,
+  SECTION_TITLE,
+  SectionHeader,
+} from "./layout";
+
 const STEPS = [
   {
     icon: (
@@ -30,31 +39,35 @@ const STEPS = [
 
 export function HowItWorksSection() {
   return (
-    <section className="bg-[#F9FAFA] py-10 md:py-12 lg:py-14">
-      <div className="max-w-[1440px] mx-auto px-6 lg:px-16 flex flex-col gap-12">
-        <div className="flex flex-col items-center gap-6 max-w-[936px] mx-auto text-center">
-          <h2 className="font-['SF_Pro_Display',_-apple-system,_Roboto,_Helvetica,_sans-serif] font-medium text-3xl md:text-[40px] text-[#0C1322] leading-snug tracking-tight">
+    <LandingSection>
+      <LandingContainer className={SECTION_STACK}>
+        <SectionHeader>
+          <h2 className={SECTION_TITLE}>
             Achieve perfect clarity by transforming messy client messages in just 3 simple steps.
           </h2>
-          <p className="text-[#0C1322] text-lg md:text-2xl leading-relaxed tracking-tight max-w-[1102px]">
+          <p className={`${SECTION_SUBTITLE} max-w-[1102px]`}>
             Paste the chaotic message, watch our tool instantly organize it, and receive a clean, professional project scope with clear requirements, timeline, and deliverables — all in seconds.
           </p>
-        </div>
+        </SectionHeader>
 
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5 sm:gap-6">
           {STEPS.map((step) => (
-            <div key={step.title} className="bg-neutral-50 border border-neutral-300 rounded-3xl p-6 flex flex-col gap-16">
+            <div key={step.title} className="bg-neutral-50 border border-neutral-300 rounded-2xl sm:rounded-3xl p-5 sm:p-6 flex flex-col gap-8 sm:gap-12 lg:gap-16">
               <div className="w-[38px] h-[38px] flex items-center justify-center">
                 {step.icon}
               </div>
-              <div className="flex flex-col gap-4">
-                <h3 className="font-['SF_Pro_Display',_-apple-system,_Roboto,_Helvetica,_sans-serif] font-medium text-2xl text-neutral-800">{step.title}</h3>
-                <p className="font-['SF_Pro_Display',_-apple-system,_Roboto,_Helvetica,_sans-serif] text-neutral-700 text-base md:text-lg leading-6">{step.description}</p>
+              <div className="flex flex-col gap-3 sm:gap-4">
+                <h3 className="font-['SF_Pro_Display',_-apple-system,_Roboto,_Helvetica,_sans-serif] font-medium text-xl sm:text-2xl text-neutral-800">
+                  {step.title}
+                </h3>
+                <p className="font-['SF_Pro_Display',_-apple-system,_Roboto,_Helvetica,_sans-serif] text-neutral-700 text-sm sm:text-base md:text-lg leading-6">
+                  {step.description}
+                </p>
               </div>
             </div>
           ))}
         </div>
-      </div>
-    </section>
+      </LandingContainer>
+    </LandingSection>
   );
 }
