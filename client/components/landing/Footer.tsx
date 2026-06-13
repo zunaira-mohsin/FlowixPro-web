@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import {
   FaFacebookF,
   FaInstagram,
@@ -47,11 +48,13 @@ export function Footer() {
       <div className={LANDING_CONTAINER}>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8 sm:gap-10">
           <div className="sm:col-span-2 lg:col-span-2 flex flex-col gap-4 sm:gap-5">
-            <img
-              src="https://api.builder.io/api/v1/image/assets/TEMP/a23c31422abf5acaf5b4af18024ee40d553385e1?width=310"
-              alt="FlowixPro Logo"
-              className="h-7 sm:h-8 w-auto max-w-[120px] sm:max-w-[150px]"
-            />
+            <Link to="/">
+              <img
+                src="https://api.builder.io/api/v1/image/assets/TEMP/a23c31422abf5acaf5b4af18024ee40d553385e1?width=310"
+                alt="FlowixPro Logo"
+                className="h-7 sm:h-8 w-auto max-w-[120px] sm:max-w-[150px]"
+              />
+            </Link>
             <p className="text-neutral-600 text-sm sm:text-base leading-6 max-w-xs">
               Turn messy client messages into clear, professional project scopes instantly. Built for modern freelancers.
             </p>
@@ -81,7 +84,7 @@ export function Footer() {
               <h4 className="font-poppins font-semibold text-neutral-900 text-sm uppercase tracking-wider">{col.title}</h4>
               <div className="flex flex-col gap-2 sm:gap-3">
                 {col.links.map((link) => (
-                  <a key={link} href="#" className="text-neutral-600 hover:text-neutral-900 text-sm transition-colors">{link}</a>
+                  <Link key={link} to="/coming-soon" className="text-neutral-600 hover:text-neutral-900 text-sm transition-colors">{link}</Link>
                 ))}
               </div>
             </div>
@@ -91,8 +94,8 @@ export function Footer() {
         <div className="border-t border-neutral-200 mt-8 sm:mt-12 pt-6 sm:pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
           <p className="text-neutral-500 text-sm">© 2024 FlowixPro. All rights reserved.</p>
           <div className="flex flex-wrap justify-center gap-4 sm:gap-6">
-            <a href="#" className="text-neutral-500 hover:text-neutral-900 text-sm transition-colors">Privacy Policy</a>
-            <a href="#" className="text-neutral-500 hover:text-neutral-900 text-sm transition-colors">Terms of Service</a>
+            <Link to="/coming-soon" className="text-neutral-500 hover:text-neutral-900 text-sm transition-colors">Privacy Policy</Link>
+            <Link to="/coming-soon" className="text-neutral-500 hover:text-neutral-900 text-sm transition-colors">Terms of Service</Link>
           </div>
         </div>
       </div>

@@ -17,8 +17,8 @@ export function HeroSection() {
         <div className="flex flex-col gap-5 w-full lg:flex-1 lg:max-w-[560px] xl:max-w-[600px] text-center lg:text-left items-center lg:items-stretch">
           <div className="flex flex-col gap-3 w-full">
             <h1 className="font-poppins font-bold text-[1.75rem] sm:text-3xl md:text-4xl lg:text-[44px] xl:text-[52px] leading-[1] sm:leading-[1] md:leading-[1] lg:leading-[1] tracking-tight text-neutral-800">
-              Instantly turn messy client messages into clear, professional{" "}
-              <span className="text-brand-primary">project scopes</span>.
+              Instantly Turn Messy Client Messages Into Clear, Professional{" "}
+              <span className="text-brand-primary">Project Scopes</span>.
             </h1>
             <p className="font-poppins text-sm sm:text-base md:text-lg text-neutral-600 leading-relaxed">
               Paste chaotic WhatsApp or Upwork messages and get a professional project breakdown in seconds. Stop guessing and start billing.

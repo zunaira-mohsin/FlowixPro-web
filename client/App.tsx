@@ -20,9 +20,13 @@ const App = () => (
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<Index />} />
+          <Route path="/product" element={<ComingSoon />} />
+          <Route path="/template" element={<ComingSoon />} />
+          <Route path="/services" element={<ComingSoon />} />
+          <Route path="/resources" element={<ComingSoon />} />
+          <Route path="/coming-soon" element={<ComingSoon />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
-          <Route path="/coming-soon" element={<ComingSoon />} />
         </Routes>
       </BrowserRouter>
     </TooltipProvider>
