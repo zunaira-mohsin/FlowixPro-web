@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { FaInstagram, FaLinkedinIn, FaXTwitter } from "react-icons/fa6";
-import { Navbar, Footer } from "@/components/landing";
+import { Navbar, Footer } from "@/components/home";
 import { toast } from "sonner";
 import { Mail, ArrowLeft, Sparkles } from "lucide-react";
 

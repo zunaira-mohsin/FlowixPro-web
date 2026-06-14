@@ -10,7 +10,7 @@ import {
   FeaturesSection,
   CTASection,
   Footer,
-} from "@/components/landing";
+} from "@/components/home";
 
 export default function Index() {
   return (

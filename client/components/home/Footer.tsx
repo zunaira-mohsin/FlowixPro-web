@@ -92,10 +92,10 @@ export function Footer() {
         </div>
 
         <div className="border-t border-neutral-200 mt-8 sm:mt-12 pt-6 sm:pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
-          <p className="text-neutral-500 text-sm">© 2024 FlowixPro. All rights reserved.</p>
+          <p className="text-neutral-500 text-sm">© 2026 FlowixPro. All rights reserved.</p>
           <div className="flex flex-wrap justify-center gap-4 sm:gap-6">
-            <Link to="/coming-soon" className="text-neutral-500 hover:text-neutral-900 text-sm transition-colors">Privacy Policy</Link>
-            <Link to="/coming-soon" className="text-neutral-500 hover:text-neutral-900 text-sm transition-colors">Terms of Service</Link>
+            <Link to="/privacy-policy" className="text-neutral-500 hover:text-neutral-900 text-sm transition-colors">Privacy Policy</Link>
+            <Link to="/terms-of-service" className="text-neutral-500 hover:text-neutral-900 text-sm transition-colors">Terms of Service</Link>
           </div>
         </div>
       </div>
