@@ -11,8 +11,7 @@ export const LANDING_SECTION =
 export const SECTION_HEADER =
   "flex flex-col items-center gap-4 sm:gap-5 md:gap-6 mx-auto text-center w-full max-w-[936px]";
 
-export const SECTION_TITLE =
-  "font-['SF_Pro_Display',_-apple-system,_Roboto,_Helvetica,_sans-serif] font-medium text-2xl sm:text-3xl md:text-4xl xl:text-[40px] text-[#0C1322] leading-snug tracking-tight";
+export const SECTION_TITLE = "font-['Outfit',_sans-serif] font-medium text-2xl sm:text-3xl md:text-4xl xl:text-[40px] text-[#0C1322] leading-snug tracking-tight";
 
 export const SECTION_SUBTITLE =
   "text-[#0C1322] text-base sm:text-lg md:text-xl lg:text-2xl leading-relaxed tracking-tight";

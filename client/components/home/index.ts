@@ -9,3 +9,5 @@ export { PricingSection } from "./PricingSection";
 export { FeaturesSection } from "./FeaturesSection";
 export { CTASection } from "./CTASection";
 export { Footer } from "./Footer";
+export { ReviewsSection } from "./ReviewsSection";
+export { BlogsSection } from "./BlogsSection";

@@ -8,6 +8,8 @@ import {
   HowItWorksSection,
   PricingSection,
   FeaturesSection,
+  ReviewsSection,
+  BlogsSection,
   CTASection,
   Footer,
 } from "@/components/home";
@@ -24,6 +26,8 @@ export default function Index() {
       <HowItWorksSection />
       <PricingSection />
       <FeaturesSection />
+      <ReviewsSection />
+      <BlogsSection />
       <CTASection />
       <Footer />
     </div>
