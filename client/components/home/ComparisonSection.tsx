@@ -30,8 +30,8 @@ export function ComparisonSection() {
         </SectionHeader>
 
         <div className="flex flex-col lg:flex-row items-stretch gap-6 sm:gap-8 lg:gap-10 w-full max-w-[1214px] mx-auto">
-          <div className="flex-1 border border-dashed border-[#B91C1C] rounded-xl p-5 sm:p-6 flex flex-col gap-4 sm:gap-6">
-            <div className="self-start bg-[#B91C1C] text-white rounded-full px-3 sm:px-4 py-1.5 sm:py-2 text-sm sm:text-base font-normal">
+          <div className="flex-1 bg-white/30 backdrop-blur-md border border-primary/20 rounded-2xl p-6 sm:p-8 flex flex-col gap-4 sm:gap-6 shadow-md hover:shadow-xl transition-shadow hover:scale-105 transform-gpu duration-300">
+            <div className="self-start bg-primary text-white rounded-full px-3 sm:px-4 py-1.5 sm:py-2 text-sm sm:text-base font-normal">
               The Problem
             </div>
             <div className="flex flex-col gap-2 sm:gap-3">
@@ -44,8 +44,8 @@ export function ComparisonSection() {
             </p>
           </div>
 
-          <div className="flex-1 border border-dashed border-[#1BBBD4] rounded-xl p-5 sm:p-6 flex flex-col gap-4 sm:gap-6">
-            <div className="self-start bg-[#1BBBD4] text-white rounded-full px-3 sm:px-4 py-1.5 sm:py-2 text-sm sm:text-base font-normal">
+          <div className="flex-1 bg-white/30 backdrop-blur-md border border-primary/20 rounded-2xl p-6 sm:p-8 flex flex-col gap-4 sm:gap-6 shadow-md hover:shadow-xl transition-shadow hover:scale-105 transform-gpu duration-300">
+            <div className="self-start bg-primary text-white rounded-full px-3 sm:px-4 py-1.5 sm:py-2 text-sm sm:text-base font-normal">
               FlowixPro Solution
             </div>
             <div className="flex gap-4 sm:gap-5">

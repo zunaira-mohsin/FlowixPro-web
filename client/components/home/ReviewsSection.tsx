@@ -106,7 +106,7 @@ export function ReviewsSection() {
   }, [emblaApi]);
 
   return (
-    <LandingSection className="bg-white py-20">
+          <LandingSection className="bg-white py-20 animate-fade-in">
       <LandingContainer className="flex flex-col items-center gap-12 max-w-6xl mx-auto">
         
         {/* Header using shared SectionHeader component for consistent styling */}

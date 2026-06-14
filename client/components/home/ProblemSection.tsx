@@ -40,9 +40,9 @@ export function ProblemSection() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5 sm:gap-6 md:gap-8">
           {MESSAGES.map((msg) => (
-            <div key={msg.source} className="bg-white border border-[#C4C4C4] rounded-2xl sm:rounded-3xl p-6 sm:p-8 lg:p-9 flex flex-col gap-3 sm:gap-4">
+            <div key={msg.source} className="bg-white/80 backdrop-blur-md border border-primary/20 rounded-2xl sm:rounded-3xl p-6 sm:p-8 lg:p-9 flex flex-col gap-3 sm:gap-4 shadow-md hover:shadow-xl transition-shadow hover:scale-105 transform-gpu duration-300">
               <div className="flex items-center justify-between gap-3">
-                <span className="font-poppins font-medium text-lg sm:text-xl text-neutral-700">{msg.source}</span>
+                <span className="px-3 py-1 bg-primary text-white rounded-full text-sm font-medium">{msg.source}</span>
                 <span className="font-poppins text-xs sm:text-sm text-neutral-700 shrink-0">{msg.time}</span>
               </div>
               <p className="font-poppins text-neutral-600 text-sm sm:text-base md:text-lg leading-6 sm:leading-7">{msg.text}</p>

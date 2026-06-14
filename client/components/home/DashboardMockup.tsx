@@ -1,6 +1,13 @@
 import { CheckIcon } from "./CheckIcon";
+import { CountUp } from "./CountUp";
 
 export function DashboardMockup() {
+  const items = [
+    { label: "Timeline", value: <CountUp end={4} suffix=" Weeks (Oct 24)" duration={2000} /> },
+    { label: "Fixed Budget", value: <>{'$'}<CountUp end={3000} suffix=" USD" duration={2500} /></> },
+    { label: "Milestones", value: <CountUp end={15} suffix=" Oct – Completion" duration={2000} /> }
+  ];
+
   return (
     <div className="w-full bg-white rounded-lg border border-[#93A3BD] overflow-hidden flex flex-col">
       <div className="flex items-center justify-between gap-2 px-3 sm:px-4 md:px-5 py-2.5 md:py-3 border-b border-[#1BBBD4]">
@@ -52,11 +59,7 @@ export function DashboardMockup() {
         </div>
 
         <div className="grid grid-cols-1 min-[420px]:grid-cols-3 gap-2 sm:gap-2.5">
-          {[
-            { label: "Timeline", value: "4 Weeks (Oct 24)" },
-            { label: "Fixed Budget", value: "$ 3,000.00 USD" },
-            { label: "Milestones", value: "15 Oct – Completion" },
-          ].map((item) => (
+          {items.map((item) => (
             <div key={item.label} className="border border-brand-primary rounded-lg sm:rounded-xl p-2 sm:p-2.5 bg-white flex flex-col gap-1 sm:gap-1.5">
               <span className="text-neutral-700 font-poppins text-[11px] md:text-xs font-medium">{item.label}</span>
               <span className="text-neutral-800 font-poppins text-[11px] md:text-xs font-semibold leading-tight">{item.value}</span>

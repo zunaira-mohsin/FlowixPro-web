@@ -1,0 +1,22 @@
+.typewriterContainer {
+  display: inline-block;
+  position: relative;
+  vertical-align: baseline;
+}
+
+.typewriterText {
+  display: inline;
+}
+
+.typewriterCursor {
+  display: inline-block;
+  width: 1ch;
+  background: currentColor;
+  margin-left: 2px;
+  animation: blink 1s steps(2, start) infinite;
+  vertical-align: baseline;
+}
+
+@keyframes blink {
+  to { opacity: 0; }
+}
