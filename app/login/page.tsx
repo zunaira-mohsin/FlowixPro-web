@@ -73,14 +73,6 @@
       if (email === user.email && password === user.password) {
         localStorage.setItem("isLoggedIn", "true");
 
-        // Swal.fire({
-        //   icon: "success",
-        //   title: "Login Successful",
-        //   text: `Welcome ${user.name}!`,
-        // });
-
-        // setEmail("");
-        // setPassword("");
         Swal.fire({
   icon: "success",
   title: "Login Successful",
